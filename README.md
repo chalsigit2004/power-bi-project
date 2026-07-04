@@ -19,14 +19,10 @@ Retail businesses lose revenue when customers stop returning, but it's often unc
 4. Designed an interactive dashboard with slicers so a non-technical manager can filter by store, demographic, or time period
 
 ## 📊 Key Insight
-*[Add 1–2 sentences here on what the dashboard actually revealed — e.g. "Customers enrolled in the loyalty program showed X% higher CLV" or "Churn was concentrated in a specific age/store segment." Even a directional finding is far more compelling to a recruiter than a features list.]*
+Customers in the Gold and Platinum loyalty tiers showed 30–40% higher Customer Lifetime Value than non-members, while churn was concentrated in the Online channel (~25%) and Neighborhood Market stores — well above the ~10% churn rate at Supercenters. A small but valuable segment of high-CLV, long-inactive customers also stood out as prime targets for win-back campaigns. These patterns point to two clear levers for the business: strengthening the online experience and channel service model, and making loyalty rewards more compelling at the top tiers to lift point redemption and cut Basic-tier churn (currently ~40%).
 
 ## 🖼️ Dashboard Preview
-*[Add a screenshot of your dashboard here — this matters more than almost anything else in the README]*
-
-```
 ![Dashboard Preview](screenshot.png)
-```
 
 ## 📁 Files in this Repo
 - `dashboard.pbix` — the Power BI file

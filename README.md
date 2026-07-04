@@ -22,6 +22,7 @@ Retail businesses lose revenue when customers stop returning, but it's often unc
 Customers in the Gold and Platinum loyalty tiers showed 30–40% higher Customer Lifetime Value than non-members, while churn was concentrated in the Online channel (~25%) and Neighborhood Market stores — well above the ~10% churn rate at Supercenters. A small but valuable segment of high-CLV, long-inactive customers also stood out as prime targets for win-back campaigns. These patterns point to two clear levers for the business: strengthening the online experience and channel service model, and making loyalty rewards more compelling at the top tiers to lift point redemption and cut Basic-tier churn (currently ~40%).
 
 ## 🖼️ Dashboard Preview
+<img width="1252" height="635" alt="screenshot" src="https://github.com/user-attachments/assets/bcf38670-1976-4d17-a91c-f6d55244ac3a" />
 ![Dashboard Preview](screenshot.png)
 
 ## 📁 Files in this Repo
